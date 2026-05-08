@@ -1,0 +1,81 @@
+Title: SoleSphere - Intelligent Footwear E-Commerce Platform (PRD v1.3)
+Owner: Product Management - Sanjeet Tripathi
+Date: October 2025
+
+Overview:
+SoleSphere is a next-generation online marketplace for footwear that combines AI-driven personalization, supply-chain transparency, and sustainability tracking. 
+The platform enables customers to browse, purchase, and review footwear while providing sellers with analytics and intelligent inventory systems.
+
+Objectives:
+1. Build scalable e-commerce web + mobile app specialized in footwear.
+2. Provide AI-driven product recommendations and fit assistance.
+3. Offer real-time inventory sync across vendors.
+4. Integrate payment, logistics, and analytics modules.
+5. Enable admin control and moderation dashboards.
+
+Modules:
+1. Customer Module
+   - Browse by category, brand, size, price, and materials.
+   - Product detail page with 360° shoe view.
+   - Add to cart, checkout, payment, and order tracking.
+   - Review moderation and spam detection.
+   - AI chatbot for assistance and size suggestions.
+
+2. Seller Module
+   - Vendor onboarding and verification.
+   - Add/update inventory and pricing.
+   - Analytics dashboard: top SKUs, margins, sales trends.
+   - Stock prediction and reorder suggestions.
+
+3. Admin Module
+   - Manage sellers, users, products, and refunds.
+   - Analytics dashboard for traffic and conversion.
+   - Global discounts and campaign manager.
+
+Non-Functional Requirements (NFR):
+- P95 API latency < 400ms
+- Availability: 99.9%
+- PCI DSS compliant payments
+- Scalable for 100k concurrent users
+- Role-based security and logging
+- Modular CI/CD with auto-deployment
+
+Dependencies:
+- Payment Gateway: Razorpay / Stripe
+- Logistics APIs: Shiprocket, Delhivery
+- Cloud Infra: Azure App Service, Blob Storage, PostgreSQL
+- Frontend: React + Next.js, Mobile: React Native
+- Backend: Node.js + NestJS
+- AI Chatbot: Azure OpenAI GPT-4o
+
+Constraints:
+- MVP budget cap: ₹8 lakh
+- Phase 1 timeline: 10 weeks
+- Team bandwidth: FE 20h/wk, BE 25h/wk, AI 15h/wk, QA 10h/wk
+- Reuse existing SSO and CRM APIs
+- Multi-currency: INR and USD
+
+Acceptance Criteria:
+- End-to-end checkout flow works.
+- Sellers can manage SKUs and view analytics.
+- Admin can moderate reviews and products.
+- Chatbot answers >80% customer queries.
+- Stable under 1000 concurrent users.
+
+Out of Scope:
+- International shipping (Phase 2)
+- AR Try-On feature (Phase 3)
+- Loyalty & referral programs
+- Offline retail POS
+
+Risks:
+- SKU data inconsistency from vendors.
+- Search latency for large catalogs.
+- AI model fine-tuning cost/time.
+- Dependency on third-party logistics uptime.
+
+Future Enhancements:
+- AR try-on and personalization.
+- Sustainability scoring by brand.
+- AI stylist and recommendation engine.
+- Generative campaign image builder.

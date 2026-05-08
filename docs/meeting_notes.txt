@@ -1,0 +1,74 @@
+Richie R: Good morning everyone, let's get started with today's meeting. First, let's review the progress on the database migration project.
+
+Chirag Kumar: The initial schema migration is complete, but we need to finalize the user access roles.
+
+Richie R: Great, Chirag. Please coordinate with the IT team to finalize those roles by Friday.
+
+Chirag Kumar: Will do.
+
+Shubhanker Tiwari: I have a question about the backup process. Are we automating it?
+
+Richie R: Yes, automation is planned. Mohit, can you take the lead on setting up automated backups?
+
+Mohit Kumar: Sure, I'll draft a plan and share it by tomorrow.
+
+Richie R: Excellent. Next, let's discuss the new onboarding workflow. Monish, any updates?
+
+Monish: The workflow is ready for review. I suggest a pilot run with the HR team next week.
+
+Richie R: Sounds good. Please schedule the pilot and collect feedback.
+
+Monish: Will do.
+
+Richie R: Now, about the upcoming client demo. Shubhanker, are the slides ready?
+
+Shubhanker Tiwari: The slides are 80% done. I'll finish them by EOD.
+
+Richie R: Please send them to me for review once done.
+
+Shubhanker Tiwari: Sure.
+
+Richie R: Let's move to the support ticket backlog. Mohit, any blockers?
+
+Mohit Kumar: No major blockers. The team is on track to clear the backlog by next week.
+
+Richie R: Good. Please keep me posted if anything changes.
+
+Chirag Kumar: Regarding the new analytics dashboard, do we have a timeline for the beta release?
+
+Richie R: Targeting end of this month. Chirag, can you coordinate with QA for testing?
+
+Chirag Kumar: Yes, I'll set up a meeting with QA.
+
+Richie R: Thank you. Any other topics?
+
+Monish: Can we discuss the cloud migration budget?
+
+Richie R: Yes, let's add that to the agenda for next week.
+
+Shubhanker Tiwari: I have a suggestion for improving sprint retrospectives.
+
+Richie R: Please share your suggestions in the team chat.
+
+Shubhanker Tiwari: Will do.
+
+Richie R: Action items for today: Chirag to finalize user roles, Mohit to draft backup automation plan, Monish to schedule onboarding pilot, Shubhanker to finish slides. Decisions: Automate backups, pilot onboarding workflow, target beta release for analytics dashboard by month-end.
+
+Richie R: Let's wrap up. Thanks everyone for your contributions. See you next week.
+
+Chirag Kumar: I'll also prepare a checklist for the QA process.
+
+Richie R: Good idea, Chirag. Please share it by Thursday.
+
+Mohit Kumar: I'll coordinate with the DevOps team for backup scripts.
+
+Richie R: Perfect. Keep the team updated.
+
+Monish: I'll send the onboarding workflow documentation to HR.
+
+Richie R: Thanks, Monish.
+
+Shubhanker Tiwari: I'll review the analytics dashboard requirements with QA.
+
+Richie R: Excellent. Let's keep the momentum going.
+
