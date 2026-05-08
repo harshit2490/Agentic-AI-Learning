@@ -2,5 +2,3 @@ langchain
 langchain-core
 langchain-ollama
 streamlit
-duckduckgo-search
-pandas
